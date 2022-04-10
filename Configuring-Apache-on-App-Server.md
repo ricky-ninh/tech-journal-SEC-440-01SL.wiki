@@ -13,9 +13,11 @@ sudo firewall-cmd --add-service=https --permanent
 sudo firewall-cmd --reload
 ```
 
-
+![app server apache step 3](https://user-images.githubusercontent.com/47866785/162597789-f90e7f0d-71b7-4f64-acbf-d77cc0352768.jpg)
 
 4. Turn on the Apache service with ```sudo systemctl start httpd```
+
+
 5. Go to client1 and using a GUI web browser, browse to the IP address of your app1 server ```http://192.168.150.30```
 
 ***
