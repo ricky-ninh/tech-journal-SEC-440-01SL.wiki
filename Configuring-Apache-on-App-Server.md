@@ -12,6 +12,7 @@ sudo firewall-cmd--add-service=http --permanent
 sudo firewall-cmd --add-service=https --permanent
 sudo firewall-cmd --reload
 ```
+![app server apache step 3 without https](https://user-images.githubusercontent.com/47866785/162598127-a6f3d218-da08-4f9a-9e1b-a7e19adcedc5.jpg)
 
 ![app server apache step 3](https://user-images.githubusercontent.com/47866785/162597789-f90e7f0d-71b7-4f64-acbf-d77cc0352768.jpg)
 
