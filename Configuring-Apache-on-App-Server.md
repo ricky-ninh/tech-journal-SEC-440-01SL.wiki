@@ -1,13 +1,20 @@
 1. Run the command ```sudo dnf install httpd -y``` on your app server.
+
 ![app server apache step 1](https://user-images.githubusercontent.com/47866785/162596736-7c415279-ca91-4d46-bdc8-08347f3e3fcf.jpg)
+
 2. Enable Apache with the command ```sudo systemctl enable httpd```
+
 ![app server apache step 2](https://user-images.githubusercontent.com/47866785/162597700-4911df82-5b0b-43dc-a06b-89f46fa4fd59.jpg)
+
 3. Add the Apache service to your app server's firewall with the below commands
 ```
 sudo firewall-cmd--add-service=http --permanent
 sudo firewall-cmd --add-service=https --permanent
 sudo firewall-cmd --reload
 ```
+
+
+
 4. Turn on the Apache service with ```sudo systemctl start httpd```
 5. Go to client1 and using a GUI web browser, browse to the IP address of your app1 server ```http://192.168.150.30```
 
