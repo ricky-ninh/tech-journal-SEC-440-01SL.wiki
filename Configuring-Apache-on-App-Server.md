@@ -22,7 +22,7 @@ sudo firewall-cmd --reload
 
 5. Using a web browser, browse to the IP address of your app1 server ```http://192.168.150.30``` and you should get something similar below.
 
-![app server apache step 5](https://user-images.githubusercontent.com/47866785/162597943-dcd516f8-50e6-4a3d-8bb1-f1dd9523e0b3.jpg)
+![app server apache step 5](https://user-images.githubusercontent.com/47866785/162598156-62e0dd3b-0e59-4b25-a13f-7dddf8b10cbb.jpg)
 
 ***
 [Back to SEC 440 Unix Test Lab Guide Using Webmin](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Unix-Test-Lab-Guide-Using-Webmin)
