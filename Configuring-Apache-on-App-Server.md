@@ -12,4 +12,4 @@ sudo firewall-cmd --reload
 5. Go to client1 and using a GUI web browser, browse to the IP address of your app1 server ```http://192.168.150.30```
 
 ***
-[Back to Unix Test Lab Guide Using Webmin](https://github.com/ricky-ninh/tech-journal/wiki/Unix-Test-Lab-Guide-Using-Webmin)
+[Back to SEC 440 Unix Test Lab Guide Using Webmin](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Unix-Test-Lab-Guide-Using-Webmin)
