@@ -17,6 +17,7 @@ sudo firewall-cmd --reload
 
 4. Turn on the Apache service with ```sudo systemctl start httpd```
 
+![app server apache step 4](https://user-images.githubusercontent.com/47866785/162597853-68ea1fca-b04e-4f16-a723-f156a73c4f50.jpg)
 
 5. Go to client1 and using a GUI web browser, browse to the IP address of your app1 server ```http://192.168.150.30```
 
