@@ -2,7 +2,7 @@
 ![app server apache step 1](https://user-images.githubusercontent.com/47866785/162596736-7c415279-ca91-4d46-bdc8-08347f3e3fcf.jpg)
 2. Enable Apache with the command ```sudo systemctl enable httpd```
 
-3. Add the Apache service to app1's firewall with the below commands
+3. Add the Apache service to your app server's firewall with the below commands
 ```
 sudo firewall-cmd--add-service=http --permanent
 sudo firewall-cmd --add-service=https --permanent
