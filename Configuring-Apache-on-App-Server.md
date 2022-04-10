@@ -1,4 +1,4 @@
-1. Run the command ```sudo dnf install httpd -y``` on your app server.
+1. To install apache on your app server, run the command ```sudo dnf install httpd -y```
 
 ![app server apache step 1](https://user-images.githubusercontent.com/47866785/162596736-7c415279-ca91-4d46-bdc8-08347f3e3fcf.jpg)
 
