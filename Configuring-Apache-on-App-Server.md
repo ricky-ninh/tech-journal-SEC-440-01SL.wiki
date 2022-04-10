@@ -19,7 +19,9 @@ sudo firewall-cmd --reload
 
 ![app server apache step 4](https://user-images.githubusercontent.com/47866785/162597853-68ea1fca-b04e-4f16-a723-f156a73c4f50.jpg)
 
-5. Go to client1 and using a GUI web browser, browse to the IP address of your app1 server ```http://192.168.150.30```
+5. Using a web browser, browse to the IP address of your app1 server ```http://192.168.150.30``` and you should get something similar below.
+
+![app server apache step 5](https://user-images.githubusercontent.com/47866785/162597943-dcd516f8-50e6-4a3d-8bb1-f1dd9523e0b3.jpg)
 
 ***
 [Back to SEC 440 Unix Test Lab Guide Using Webmin](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Unix-Test-Lab-Guide-Using-Webmin)
