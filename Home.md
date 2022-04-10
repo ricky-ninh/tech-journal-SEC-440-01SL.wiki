@@ -1,5 +1,3 @@
-Welcome to the tech-journal-SEC-440-01SL wiki!
-
 Webmin is a Systems Administration tool for Unix systems. It has a web interface where you can use modules such as Bind DNS, DHCP, and Samba Windows File Sharing for your networks. This project is focused on making a test lab guide for server management within the Webmin user interface. The group will implement services like DNS and DHCP to manage a server within Webmin and create test lab guides for others to be able to use.
 
 ***
