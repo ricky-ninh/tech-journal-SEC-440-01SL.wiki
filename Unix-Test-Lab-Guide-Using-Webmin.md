@@ -31,19 +31,6 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 * https://docs.google.com/document/d/1LNO7He4_IadWos-lwYr5JO79VL4F-siZO7HeQg4eKCA/
 ### How To Recover Deleted Modules in Webmin
 * https://docs.google.com/document/d/1QjJMia2uePwyJxyZm_tDukxC7sgTy5D_WpY6gwhdN6M/
-### How To Configure Apache
-1. Run the command ```sudo dnf install httpd -y``` on your app server.
-![app server apache step 1](https://user-images.githubusercontent.com/47866785/162596736-7c415279-ca91-4d46-bdc8-08347f3e3fcf.jpg)
-2. Enable Apache with the command ```sudo systemctl enable httpd```
-
-3. Add the Apache service to app1's firewall with the below commands
-```
-sudo firewall-cmd--add-service=http --permanent
-sudo firewall-cmd --add-service=https --permanent
-sudo firewall-cmd --reload
-```
-4. Turn on the Apache service with the command ```sudo systemctl start httpd```
-5. Go to client1 and using a GUI web browser, browse to the IP address of your app1 server ```http://192.168.150.30```
 
 ***
 
