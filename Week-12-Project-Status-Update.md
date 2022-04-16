@@ -5,5 +5,7 @@ Following the DNS RPZ guide, I’m unable to create the blocked zones file and c
 
 ![image](https://user-images.githubusercontent.com/47866785/163660412-924ba3e4-5bdc-462e-8d16-cb460b3d814f.png)
 
+![image](https://user-images.githubusercontent.com/47866785/163660469-2146db63-39b2-4a93-ae11-f7d74095a7f4.png)
+
 
 Once I get DNS RPZ and Suricata working and figure out how to set up SSL proxy and show logs for it using Squid, then I’ll work on setting up modsecurity and work on configuring CIS benchmarks for Rocky Linux.
