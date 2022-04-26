@@ -31,8 +31,8 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 * https://docs.google.com/document/d/1Cb7VpguvhbDLyHe1NHye7kJyb_MSvBGbt2Nz2zSq3Nk/
 ### Squid Proxy Server Configuration Using Webmin
 * https://docs.google.com/document/d/1LNO7He4_IadWos-lwYr5JO79VL4F-siZO7HeQg4eKCA/
-### How To Recover Deleted Modules in Webmin
-* https://docs.google.com/document/d/1QjJMia2uePwyJxyZm_tDukxC7sgTy5D_WpY6gwhdN6M/
+### Common Webmin Errors
+* [Errors You May Run Into](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Errors-You-May-Run-Into)
 
 ***
 
