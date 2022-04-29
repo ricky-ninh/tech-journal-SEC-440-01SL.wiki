@@ -20,7 +20,7 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 ***
 
 ### How To Install GNOME on Rocky Linux
-* [How To Install GNOME on Rocky Linux](https://docs.google.com/document/d/1vejDy0X88VP3mohle6Re37Bbw0ZeUW7eiQ5rUkb-9sA/)
+* https://docs.google.com/document/d/1vejDy0X88VP3mohle6Re37Bbw0ZeUW7eiQ5rUkb-9sA/
 ### DHCP Configuration Using Webmin
 * https://docs.google.com/document/d/1tomaU6B8ANK7ZuMR7ukfu9Tpg4pXv5RZJPbf3ey07EU/
 ### Bind DNS Configuration Using Webmin
