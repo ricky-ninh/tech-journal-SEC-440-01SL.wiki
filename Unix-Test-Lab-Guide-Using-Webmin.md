@@ -26,7 +26,7 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 ### How To Install Webmin Modules
 * [How To Install Webmin Modules](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/How-To-Install-Webmin-Modules)
 ### Configuring Apache Web Server
-* [Configuring Apache Web Server](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Configuring-Apache-Web-Server
+* [Configuring Apache Web Server](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Configuring-Apache-Web-Server)
 ### DHCP Configuration Using Webmin
 * https://docs.google.com/document/d/1tomaU6B8ANK7ZuMR7ukfu9Tpg4pXv5RZJPbf3ey07EU/
 ### Bind DNS Configuration Using Webmin
