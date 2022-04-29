@@ -16,6 +16,8 @@
 
 ![app server modsecurity sudo restart apache](https://user-images.githubusercontent.com/47866785/166081323-90c6c4cd-1cfa-4d77-90e2-49b7fb30169d.jpg)
 
-4. Make sure the version of modsecurity you installed is at least 2.9
+4. Make sure the version of modsecurity you installed is at least 2.9 with the command ```sudo yum info mod_security```
 
 ![app server modsecurity sudo yum info modsecurity](https://user-images.githubusercontent.com/47866785/166081699-a7d8d8b7-ac56-4772-8a8c-9dfa7c42be05.jpg)
+
+5.
