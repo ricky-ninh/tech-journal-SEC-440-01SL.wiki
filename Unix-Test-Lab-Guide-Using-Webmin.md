@@ -23,8 +23,8 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 * https://docs.google.com/document/d/1vejDy0X88VP3mohle6Re37Bbw0ZeUW7eiQ5rUkb-9sA/
 ### How To Install Webmin on Rocky Linux
 * https://docs.google.com/document/d/17RcVS2441jfC58X7Bj7R1ZtjJlQQ5MJ2pqn56OvXGmg/
-###
-* 
+### Configuring Apache Web Server
+* https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Configuring-Apache-Web-Server
 ### DHCP Configuration Using Webmin
 * https://docs.google.com/document/d/1tomaU6B8ANK7ZuMR7ukfu9Tpg4pXv5RZJPbf3ey07EU/
 ### Bind DNS Configuration Using Webmin
