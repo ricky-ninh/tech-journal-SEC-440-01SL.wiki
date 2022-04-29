@@ -9,10 +9,10 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 | VM Name  | LAN IP | Description |
 | ------------- | ------------- | ------------- |
 | fw01  | 192.168.150.1 LAN on 10.200.200.110 WAN | Basic PFSense Firewall |
-| client1 (Rocky1) | 192.168.150.20 | Rocky Linux 8, Linux Desktop Environment, Webmin Installed |
+| client1 (Rocky1) | 192.168.150.20 | Rocky Linux 8, Linux Desktop Environment, Webmin Installed, Samba |
 | dc1 (Rocky2)  | 192.168.150.10 | Rocky Linux 8, DNS, DHCP, Webmin Installed |
 | fw1 (Rocky3)  | 192.168.150.2 | Rocky Linux 8 |
-| app1 (Rocky4) | 192.168.150.30 | Rocky Linux 8, Webmin Installed, Apache, Samba, Squid |
+| app1 (Rocky4) | 192.168.150.30 | Rocky Linux 8, Webmin Installed, Apache, Squid |
 | wks-01 |192.168.150.40 | Windows 10 Workstation, DHCP assigned address, Access Samba |
 
 ***
