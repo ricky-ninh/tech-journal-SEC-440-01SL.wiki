@@ -8,5 +8,5 @@
 
 3. Click on the _Install Now_ button
 
-![Un-used modules Webmin install now](https://user-images.githubusercontent.com/47866785/165886185-ad5ce4b8-5698-4d08-bedb-cf88bfa5a009.jpg)
+![Un-used modules Webmin install now](https://user-images.githubusercontent.com/47866785/165886232-ca30a56f-792e-448f-a0d4-7bdbb042073d.jpg)
 
