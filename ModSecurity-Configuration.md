@@ -10,5 +10,9 @@
 
 ![app server modsecurity sudo yum install modsecurity yes](https://user-images.githubusercontent.com/47866785/166081068-e78a1911-bf4c-437e-a1ff-6e463e8bc388.jpg)
 
+![app server modsecurity sudo yum install modsecurity complete output](https://user-images.githubusercontent.com/47866785/166081195-f750d694-fc9f-48e4-ada8-278c3682e55d.jpg)
 
-3.
+3. Run the command ```sudo systemctl restart httpd``` to restart Apache
+
+![app server modsecurity sudo restart apache](https://user-images.githubusercontent.com/47866785/166081323-90c6c4cd-1cfa-4d77-90e2-49b7fb30169d.jpg)
+
