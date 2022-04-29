@@ -8,7 +8,7 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 | client1 (Rocky1) | 192.168.150.20 | Rocky Linux 8, Linux Desktop Environment, Webmin Installed |
 | dc1 (Rocky2)  | 192.168.150.10 | Rocky Linux 8, DNS, DHCP |
 | fw1 (Rocky3)  | 192.168.150.2 | Rocky Linux 8, DHCP, DNS services allowed |
-| app1 (Rocky4) | 192.168.150.30 | Rocky Linux 8, Webmin Installed |
+| app1 (Rocky4) | 192.168.150.30 | Rocky Linux 8, Webmin Installed, Samba |
 | wks-01 |192.168.150.40 | Windows 10 Workstation, DHCP assigned address, Access Samba |
 
 ***
