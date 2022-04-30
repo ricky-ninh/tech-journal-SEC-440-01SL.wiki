@@ -8,4 +8,9 @@
 
 ![app server modsecurity sudo dnf config manager](https://user-images.githubusercontent.com/47866785/166083360-39c1066b-6f48-4ba9-8ff2-b033cb2b8a50.jpg)
 
-3. 
+3. Install additional repositories with these commands: 
+```dnf install epel-release -y```
+```dnf install https://rpms.remirepo.net/enterprise/remi-release-8.rpm -y```
+```dnf config-manager --set-enabled remi```
+
+4.
