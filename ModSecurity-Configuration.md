@@ -10,7 +10,9 @@
 
 3. Install additional repositories with these commands: 
 ```dnf install epel-release -y```
+
 ```dnf install https://rpms.remirepo.net/enterprise/remi-release-8.rpm -y```
+
 ```dnf config-manager --set-enabled remi```
 
 4.
