@@ -1,7 +1,7 @@
 **Note: You should install ModSecurity on the server that's hosting Apache as you will need Apache for this**
-1. Update the repository by running the command ```sudo dnf update -y``` 
+1. Update the packages by running the command ```sudo dnf update``` 
 
-![app server modsecurity sudo dnf update repo](https://user-images.githubusercontent.com/47866785/166082576-3bbdbad5-c6b6-4dea-b137-86ddbd7263d5.jpg)
+![app server modsecurity sudo dnf update repo](https://user-images.githubusercontent.com/47866785/166083216-82184f54-f8d3-4262-aec3-5d52d09c88d1.jpg)
 
 
 2. Run the command ```sudo dnf install mod_security``` to download and install the ModSecurity Apache module. Press ```y```
