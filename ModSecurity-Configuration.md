@@ -54,3 +54,10 @@ Run the command ```sudo ./build.sh``` to configure modsecurity to adapt it to yo
 
 ![image](https://user-images.githubusercontent.com/47866785/166084962-5e28cfa1-7230-4b12-ba6e-34436f5c75e8.png)
 
+You can ignore the **fatal:** messages
+
+9. Run the command ```sudo ./configure --with-maxmind=no``` to fix any dependency issue just in case there is any
+
+![image](https://user-images.githubusercontent.com/47866785/166085020-3f2067fe-14ed-4148-95a1-3bf5255e1d07.png)
+
+10. 
