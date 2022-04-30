@@ -70,4 +70,6 @@ You can ignore the **fatal:** messages
 
 ![image](https://user-images.githubusercontent.com/47866785/166086090-397b6962-6d5e-4b01-a62b-bf57227d6410.png)
 
-12.
+12. Run the command ```cd ModSecurity-apache``` to go into the ModSecurity-apache directory. Once you're there, run the commands ```sudo ./autogen.sh ``` and ```sudo ./configure --with-libmodsecurity=/usr/local/modsecurity/ ``` to compile and install the ModSecurity-apache repository
+
+![image](https://user-images.githubusercontent.com/47866785/166086131-bccfcbb5-56ce-456b-9bd2-66db3067d2e3.png)
