@@ -42,4 +42,15 @@ Run the command ```wget -P ~/modsec https://github.com/SpiderLabs/ModSecurity/re
 
 ![image](https://user-images.githubusercontent.com/47866785/166084655-a9fb77cd-0cad-4b53-905a-8652211d0991.png)
 
-7.
+7. Run the command ```sudo tar xzf modsecurity-v3.0.5.tar.gz``` to extract the ModSecurity source code 
+
+![image](https://user-images.githubusercontent.com/47866785/166084690-3b41d899-d5c4-47ee-9c46-0be73c8b0448.png)
+
+8. Run the command ```cd modsecurity-v3.0.5.tar.gz``` to go to the modsecurity source directory. 
+
+Run the command ```sudo ./build.sh``` to configure modsecurity to adapt it to your linux system and see if there's any required dependency that is missing
+
+![image](https://user-images.githubusercontent.com/47866785/166084781-550310a8-9900-4a35-9ef9-9e10cf0af567.png)
+
+![image](https://user-images.githubusercontent.com/47866785/166084962-5e28cfa1-7230-4b12-ba6e-34436f5c75e8.png)
+
