@@ -30,7 +30,5 @@
 
 ![image](https://user-images.githubusercontent.com/47866785/166084194-52683e3f-b2e2-4e2e-957c-6538e38de511.png)
 
-![image](https://user-images.githubusercontent.com/47866785/166084256-d3010caf-a1f4-4fd7-9760-5bfa1c97aa26.png)
-
 
 5. 
