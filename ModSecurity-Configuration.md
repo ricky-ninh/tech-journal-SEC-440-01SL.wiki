@@ -66,4 +66,8 @@ You can ignore the **fatal:** messages
 
 ![image](https://user-images.githubusercontent.com/47866785/166085793-8a78e1d6-bd25-4d42-888a-ba1c3cbe1752.png)
 
-11. 
+11. Go back to the root directory with the command ```sudo cd ~``` and clone the git repository for the ModSecurity Apache connector with the command ```sudo git clone https://github.com/SpiderLabs/ModSecurity-apache```
+
+
+
+12.
