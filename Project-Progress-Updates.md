@@ -9,3 +9,6 @@
 
 ## Week 14 Progress Update 
 * [Week 14 Progress Update](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Week-14-Progress-Update)
+
+***
+[Back to SEC 440 01SL](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki)
