@@ -58,7 +58,7 @@ You can ignore the **fatal:** messages
 
 9. Run the command ```sudo ./configure --with-maxmind=no``` to fix any dependency issue just in case there is any
 
-![image](https://user-images.githubusercontent.com/47866785/166085020-3f2067fe-14ed-4148-95a1-3bf5255e1d07.png)
+![image](https://user-images.githubusercontent.com/47866785/166085145-bb87a930-5355-45f0-8199-847b6a36afa6.png)
 
 10. Run the command ```sudo make``` and ```sudo make install``` to compile and install ModSecurity on Rocky Linux 8
 
