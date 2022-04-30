@@ -4,7 +4,7 @@
 ![app server modsecurity sudo yum update repo](https://user-images.githubusercontent.com/47866785/166080712-bad6f6e0-f307-4210-81ad-7ae532ceee9c.jpg)
 
 
-2. Run the command ```sudo yum install mod_security``` to download and install the ModSecurity Apache module. Press ```y```
+2. Run the command ```sudo dnf install mod_security``` to download and install the ModSecurity Apache module. Press ```y```
 
 ![app server modsecurity sudo dnf install modsecurity](https://user-images.githubusercontent.com/47866785/166082305-4c8515f1-8a3b-433d-a0d1-1272828e7c22.jpg)
 
@@ -16,8 +16,8 @@
 
 ![app server modsecurity sudo restart apache](https://user-images.githubusercontent.com/47866785/166081323-90c6c4cd-1cfa-4d77-90e2-49b7fb30169d.jpg)
 
-4. Make sure the version of modsecurity you installed is at least 2.9 with the command ```sudo yum info mod_security```
+4. Make sure the version of modsecurity you installed is at least 2.9 with the command ```sudo dnf info mod_security```
 
-![app server modsecurity sudo yum info modsecurity](https://user-images.githubusercontent.com/47866785/166081699-a7d8d8b7-ac56-4772-8a8c-9dfa7c42be05.jpg)
+![app server modsecurity sudo dnf info modsecurity](https://user-images.githubusercontent.com/47866785/166082463-82ab255b-6295-4571-995f-bfde2297f0df.jpg)
 
 5.
