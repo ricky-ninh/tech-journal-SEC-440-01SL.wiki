@@ -24,7 +24,7 @@
 
 ![image](https://user-images.githubusercontent.com/47866785/166083622-e1d62890-acc2-47ce-935c-32df0ffe5e64.png)
 
-![image](https://user-images.githubusercontent.com/47866785/166083680-7aeaaee7-ba22-4c06-97f4-b3fb450fff3f.png)
+![image](https://user-images.githubusercontent.com/47866785/166084318-801b6ea7-8b0a-4144-95e3-d5bd7b339ae0.png)
 
 4. Run the command ```sudo dnf install gcc-c++ flex bison yajl curl-devel curl zlib-devel pcre-devel autoconf automake git curl make libxml2-devel pkgconfig libtool httpd-devel redhat-rpm-config git wget openssl openssl-devel vim GeoIP-devel doxygen yajl-devel libmaxminddb libmaxminddb-devel GeoIP-devel lmdb lmdb-devel ssdeep-devel lua-devel perl-File-Path -y``` to install the required dependencies
 
