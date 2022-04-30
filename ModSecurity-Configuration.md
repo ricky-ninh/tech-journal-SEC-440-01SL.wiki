@@ -34,4 +34,8 @@
 
 ![image](https://user-images.githubusercontent.com/47866785/166084419-4b209c16-17e8-450b-bd25-1d56dbcb4956.png)
 
-6. Run the command ```sudo cd ~/modsec``` to go into the modsec directory. Run the command ```wget -P ~/modsec https://github.com/SpiderLabs/ModSecurity/releases/download/v3.0.5/modsecurity-v3.0.5.tar.gz``` to download the ModSecurity source code
+6. Run the command ```cd ~/modsec``` to go into the modsec directory. 
+Run the command ```wget -P ~/modsec https://github.com/SpiderLabs/ModSecurity/releases/download/v3.0.5/modsecurity-v3.0.5.tar.gz``` to download the ModSecurity source code
+
+![image](https://user-images.githubusercontent.com/47866785/166084610-20631f17-37d2-439f-bf60-c0f27b4ab935.png)
+
