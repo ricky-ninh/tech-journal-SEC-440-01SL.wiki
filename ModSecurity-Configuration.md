@@ -30,5 +30,8 @@
 
 ![image](https://user-images.githubusercontent.com/47866785/166084194-52683e3f-b2e2-4e2e-957c-6538e38de511.png)
 
+5. Run the command ```sudo mkdir ~/modsec``` to create a temporary directory to store the source tarballs 
 
-5. 
+![image](https://user-images.githubusercontent.com/47866785/166084419-4b209c16-17e8-450b-bd25-1d56dbcb4956.png)
+
+6. 
