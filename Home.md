@@ -50,5 +50,7 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 
 ***
 
+# Project Progress Updates
+* [Project Progress Updates](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Project-Progress-Updates)
 
 
