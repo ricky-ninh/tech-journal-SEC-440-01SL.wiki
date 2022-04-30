@@ -60,5 +60,8 @@ You can ignore the **fatal:** messages
 
 ![image](https://user-images.githubusercontent.com/47866785/166085145-bb87a930-5355-45f0-8199-847b6a36afa6.png)
 
-10. Run the command ```sudo make``` and ```sudo make install``` to compile and install ModSecurity on Rocky Linux 8
+10. Run the commands ```sudo make``` and ```sudo make install``` to compile and install ModSecurity on Rocky Linux 8
+
+![image](https://user-images.githubusercontent.com/47866785/166085177-b0000f9d-dc02-4946-bd02-e07a54376d61.png)
+
 
