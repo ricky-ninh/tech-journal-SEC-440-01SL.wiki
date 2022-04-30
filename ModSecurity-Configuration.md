@@ -16,4 +16,14 @@
 
 ```sudo dnf config-manager --set-enabled remi```
 
+![image](https://user-images.githubusercontent.com/47866785/166083532-dc008c65-b85e-4d8c-83ac-f48776773ded.png)
+
+![image](https://user-images.githubusercontent.com/47866785/166083552-b62479f2-265a-4240-9df1-63f67983798e.png)
+
+![image](https://user-images.githubusercontent.com/47866785/166083640-e01f553a-4992-461b-b9cd-00aa526f841f.png)
+
+![image](https://user-images.githubusercontent.com/47866785/166083622-e1d62890-acc2-47ce-935c-32df0ffe5e64.png)
+
+
+
 4.
