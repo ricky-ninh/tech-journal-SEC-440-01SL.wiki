@@ -79,4 +79,5 @@ Once you're there, run the commands ```sudo ./autogen.sh ```, ```sudo ./configur
 
 ![image](https://user-images.githubusercontent.com/47866785/166088184-89c5756d-1229-45a0-9a78-188b13dfe365.png)
 
+![image](https://user-images.githubusercontent.com/47866785/166088237-221c77ac-6c67-457e-a3d9-53b03daf5f83.png)
 
