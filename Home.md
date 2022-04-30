@@ -41,7 +41,7 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 * https://docs.google.com/document/d/1RMkky79-4XRrY69OexizD6INkNiDkyxrk_8z_qnjQtg/
 ### DNS RPZ Configuration
 * https://docs.google.com/document/d/18p1XYILoIz5deMs53yoVe5o2giiOwhmS0qX86P2fbIg/
-### Suricata Configuration
+### Suricata Configuration Using Webmin
 * https://docs.google.com/document/d/10r-T-yWrMllaZqLO3h39MdsIGSWKRYRME9RuokLbbTo/
 ### Squid Proxy Server Configuration Using Webmin
 * https://docs.google.com/document/d/1LNO7He4_IadWos-lwYr5JO79VL4F-siZO7HeQg4eKCA/
