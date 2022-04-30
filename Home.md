@@ -35,7 +35,8 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 * https://docs.google.com/document/d/1tomaU6B8ANK7ZuMR7ukfu9Tpg4pXv5RZJPbf3ey07EU/
 ### Bind DNS Configuration Using Webmin
 * https://docs.google.com/document/d/18nWr50-92da9eM8L9PliqQE45fyi0iXxNBlXYaEobPk/
-### [ModSecurity Configuration](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/ModSecurity-Configuration)
+### ModSecurity Configuration 
+* [ModSecurity Configuration](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/ModSecurity-Configuration)
 ### Samba Configuration Using Webmin
 * https://docs.google.com/document/d/1RMkky79-4XRrY69OexizD6INkNiDkyxrk_8z_qnjQtg/
 ### DNS RPZ Configuration
