@@ -21,5 +21,8 @@ Use the command line in Webmin by clicking on the command line terminal icon
 
 ![image](https://user-images.githubusercontent.com/47866785/166192701-551002fa-1a33-45eb-8aa1-2f0feb8ca4d5.png)
 
-6.
+6. 
+
+![image](https://user-images.githubusercontent.com/47866785/166192775-dfd339bd-4018-4857-b3ec-56b848ed6e45.png)
+
 
