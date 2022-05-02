@@ -24,7 +24,9 @@ Run ```dnf repolist``` to make sure that repositories are configured correctly. 
 
 ![image](https://user-images.githubusercontent.com/47866785/166199620-7f940a07-6394-4c28-8f1d-a3c2943ed00b.png)
 
-For repositories that are in use, inspect the configuration files to make sure all settings are correctly applied with ```cat /etc/yum.repos.d/Rocky-Base.repo```
+For repositories that are in use, inspect the configuration files to make sure all settings are correctly applied with 
+
+```cat /etc/yum.repos.d/Rocky-Base.repo```
 
 ![image](https://user-images.githubusercontent.com/47866785/166200434-c1101bf8-1a4e-4dd2-a265-3dbee09b0f5e.png)
 
