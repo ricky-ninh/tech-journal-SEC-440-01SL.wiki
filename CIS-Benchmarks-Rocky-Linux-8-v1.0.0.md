@@ -15,6 +15,8 @@ Run the following commands and make sure the output is as indicated:
 
 ```<No output>```
 
+![image](https://user-images.githubusercontent.com/47866785/166185200-a7d1629c-8ea9-44c8-bc01-c5de43084a4d.png)
+
 
 **Remediation**
 Edit or create a file in the ```/etc/modprobe.d``` directory ending in ```.conf```
