@@ -5,7 +5,7 @@ Use the command line in Webmin by clicking on the command line terminal icon
 
 ![image](https://user-images.githubusercontent.com/47866785/166191357-b1c0d84a-51c0-4ed7-9802-6f35259875e8.png)
 
-2. Run the command ```sudo systemctl enable --now squid```
+2. Run the command ```sudo systemctl enable --now squid``` to make sure Squid is running and enabled to start automatically
 
 ![image](https://user-images.githubusercontent.com/47866785/166191712-f87da699-bbfd-46aa-8779-828844644d02.png)
 
