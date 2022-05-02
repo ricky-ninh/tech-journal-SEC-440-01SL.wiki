@@ -12,3 +12,10 @@ Run the following commands and make sure the output is as indicated:
 install /bin/true
 # lsmod | grep usb-storage
 <No output>```
+
+**Remediation**
+Edit or create a file in the ```/etc/modprobe.d``` directory ending in ```.conf```
+Example: ```vim /etc/modprobe.d/usb_storage.conf```
+and add the following line:
+
+```install usb-storage /bin/true```
