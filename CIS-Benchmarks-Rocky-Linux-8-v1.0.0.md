@@ -2,9 +2,11 @@
 USB Storage is a way to transfer and store files without the use of network connectivity. The usage of this provides a way for USB-based malware to invade networks.
 
 **Rationale**
+
 Restricting USB storage access on systems will decrease physical attacks for devices and lessen the potential attack vectors for malware.
 
 **Audit**
+
 Run the following commands and make sure the output is as indicated:
 
 ```# modprobe -n -v usb-storage```
@@ -43,6 +45,7 @@ For repositories that are in use, inspect the configuration files to make sure a
 
 ![image](https://user-images.githubusercontent.com/47866785/166200434-c1101bf8-1a4e-4dd2-a265-3dbee09b0f5e.png)
 
+**Remediation**
 
 
 
