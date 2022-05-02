@@ -60,4 +60,4 @@ By monitoring the filesystem state, compromised files can be detected to prevent
 
 ```# rpm -q aide
 
-aide-<version>
+aide-<version>```
