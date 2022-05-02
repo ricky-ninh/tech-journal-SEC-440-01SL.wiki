@@ -59,9 +59,27 @@ Advanced Intrusion Detection Environment (AIDE) is a intrusion detection tool th
 By monitoring the filesystem state, compromised files can be detected to prevent or limit the exposure of accidental or malicious misconfigurations or modified binaries.
 
 **Audit**
+Run the command to verify that AIDE is installed
 
 ```
 # rpm -q aide
 
 aide-<version>
 ```
+
+**Remediation**
+Run the following command to install AIDE
+
+```dnf install aide```
+
+Configure AIDE as appropriate for your environment
+
+To initialize ADIE, run the following commands
+
+```
+# aide --init
+
+# mv /var/lib/aide/aide.db.new.gz /var/lib/aide/aide.db.gz
+```
+
+
