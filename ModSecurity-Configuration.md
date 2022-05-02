@@ -1,4 +1,9 @@
+ModSecurity is an open source firewall. It provides protection from web applications attacks and allows for HTTP traffic monitoring, logging and access control.
+
+Remember when installing anything, always use least privilege and use a sudo user.
+
 **Note: You should install ModSecurity on the server that's hosting Apache as you will need Apache for this**
+
 1. Update the packages by running the command ```sudo dnf update``` 
 
 ![app server modsecurity sudo dnf update repo](https://user-images.githubusercontent.com/47866785/166083216-82184f54-f8d3-4262-aec3-5d52d09c88d1.jpg)
