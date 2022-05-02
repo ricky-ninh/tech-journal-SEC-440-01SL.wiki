@@ -46,10 +46,18 @@ For repositories that are in use, inspect the configuration files to make sure a
 ![image](https://user-images.githubusercontent.com/47866785/166200434-c1101bf8-1a4e-4dd2-a265-3dbee09b0f5e.png)
 
 **Remediation**
+
 Configure your package manager repositories according to the site policy.
 
+### 1.3.1 Ensure AID is installed (Automated)
 
+Advanced Intrusion Detection Environment (AIDE) is a intrusion detection tool that uses predefined rules to check the integrity of files and directories in the Linux operating system. AIDE has its own database to check the integrity of files and directories.
 
+**Rationale**
+By monitoring the filesystem state, compromised files can be detected to prevent or limit the exposure of accidental or malicious misconfigurations or modified binaries.
 
+**Audit**
 
+```# rpm -q aide
 
+aide-<version>
