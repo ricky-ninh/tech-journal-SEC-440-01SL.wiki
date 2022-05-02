@@ -1,4 +1,6 @@
-These Benchmarks are from the Official CIS Benchmarks Rocky Linux 8. You can learn more and download them at the [CIS Website](https://www.cisecurity.org/cis-benchmarks/)
+These Benchmarks are from the Official CIS Benchmarks Rocky Linux 8.
+
+You can learn more and download them at the [CIS Website](https://www.cisecurity.org/cis-benchmarks/)
 
 [CIS Benchmarks Rocky Linux 8 v1.0.0](https://drive.google.com/file/d/11fWY0FarjiYvbrfcWzJf84uTASe8a4vQ/)
 
