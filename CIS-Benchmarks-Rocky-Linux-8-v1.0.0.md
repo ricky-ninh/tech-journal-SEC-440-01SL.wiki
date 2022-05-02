@@ -1,19 +1,3 @@
-### 1.2.1 Ensure GPG Keys are configured (Manual)
-
-The RPM Package Manager implements GPG key signing to verify package integrity during and after installaion.
-
-**Rationale**
-It's important to make sure that updates are received from a valid source to protect against spoofing that could lead to accidentally installing malware on the system. Always verify the GPG keys are configured correctly for your system.
-
-**Audit**
-List all GPG key URLS
-
-Each repository should have a _gpgkey_ with a URL pointing to the location of the GPG key, either local or remote.
-
-```# grep -r gpgkey /etc/yum.repos.d/* /etc/dnf/dnf.conf
-
-List installed GPG keys
-
 ### 1.2.3 Ensure package manager repositories are configured (Manual)
 
 **Rationale**
