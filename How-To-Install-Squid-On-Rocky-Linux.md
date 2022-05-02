@@ -14,3 +14,6 @@ Use the command line in Webmin by clicking on the command line terminal icon
 ![image](https://user-images.githubusercontent.com/47866785/166192020-7c04fd9b-6fb1-4dbe-a3ab-2b04cc01d509.png)
 
 4.
+
+![image](https://user-images.githubusercontent.com/47866785/166192569-917b350d-2dec-4f61-8c9a-cc08399cbe4a.png)
+
