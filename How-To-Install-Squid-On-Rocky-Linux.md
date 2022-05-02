@@ -9,4 +9,8 @@ Use the command line in Webmin by clicking on the command line terminal icon
 
 ![image](https://user-images.githubusercontent.com/47866785/166191712-f87da699-bbfd-46aa-8779-828844644d02.png)
 
-3. 
+3. Run the command ```sudo nano /etc/squid/squid.conf``` to make configuration changes to the Squid configuration file
+
+![image](https://user-images.githubusercontent.com/47866785/166192020-7c04fd9b-6fb1-4dbe-a3ab-2b04cc01d509.png)
+
+4.
