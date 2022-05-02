@@ -7,7 +7,6 @@ Restricting USB storage access on systems will decrease physical attacks for dev
 **Audit**
 Run the following commands and make sure the output is as indicated:
 
-
 ```# modprobe -n -v usb-storage
 install /bin/true
 # lsmod | grep usb-storage
