@@ -19,6 +19,7 @@ Each repository should have a _gpgkey_ with a URL pointing to the location of th
 **Rationale**
 If a system's package repositories are configured incorrectly, important patches may not be identified or a compromised or rogue repository can introduce compromised software.
 
+
 **Audit**
 Run ```dnf repolist``` to make sure that repositories are configured correctly. The output may vary depending on the repositories that are currently installed and configured on the system.
 
