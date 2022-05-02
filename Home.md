@@ -33,7 +33,7 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 * [Configuring Apache Web Server](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Configuring-Apache-Web-Server)
 ### DHCP Configuration Using Webmin
 * https://docs.google.com/document/d/1tomaU6B8ANK7ZuMR7ukfu9Tpg4pXv5RZJPbf3ey07EU/
-### Bind DNS Configuration Using Webmin
+### BIND DNS Configuration Using Webmin
 * https://docs.google.com/document/d/18nWr50-92da9eM8L9PliqQE45fyi0iXxNBlXYaEobPk/
 ### ModSecurity Configuration 
 * [ModSecurity Configuration](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/ModSecurity-Configuration)
@@ -45,6 +45,8 @@ Webmin is a Systems Administration tool for Unix systems. It has a web interface
 * https://docs.google.com/document/d/10r-T-yWrMllaZqLO3h39MdsIGSWKRYRME9RuokLbbTo/
 ### Squid Proxy Server Configuration Using Webmin
 * https://docs.google.com/document/d/1LNO7He4_IadWos-lwYr5JO79VL4F-siZO7HeQg4eKCA/
+### CIS Benchmarks
+* [CIS Benchmarks](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/CIS-Benchmarks-Rocky-Linux-8-v1.0.0)
 ### Common Webmin Errors
 * [Errors You May Run Into](https://github.com/ricky-ninh/tech-journal-SEC-440-01SL/wiki/Errors-You-May-Run-Into)
 
